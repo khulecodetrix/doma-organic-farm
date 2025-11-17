@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Organic Products - Doma Farm</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a href="https://wa.me/263777123456?text=Hello%20Doma%20Farm" class="whatsapp-float" target="_blank">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+    </a>
+
+    <header>
+        <nav>
+            <div class="logo">🌿 Doma Organic Farm</div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="products.html" class="active">Products</a></li>
+                <li><a href="practices.html">Our Practices</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">☰</div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <h1>Our Organic Products</h1>
+            <p>All grown & raised on our farm in Doma, Mhangura</p>
+        </section>
+
+        <section class="products-section">
+            <div class="container">
+                <!-- Crops -->
+                <h2 class="category-title">🌱 Organic Crops</h2>
+                <div class="products-grid">
+                    <div class="product-detail-card">
+                        <img src="images/turmeric.jpg" alt="Fresh Turmeric">
+                        <div class="product-info">
+                            <h3>Golden Turmeric</h3>
+                            <p class="description">Hand-harvested rhizomes with high curcumin content. Anti-inflammatory, perfect for teas, curries, and health supplements.</p>
+                            <div class="details">
+                                <p><strong>Available:</strong> Fresh (May-July), Dried powder (year-round)</p>
+                                <p><strong>Packaging:</strong> 500g, 1kg, 5kg bulk</p>
+                                <p class="price">$8 / kg (fresh) | $15 / kg (dried powder)</p>
+                            </div>
+                            <button class="order-btn" onclick="orderProduct('Turmeric')">Order on WhatsApp</button>
+                        </div>
+                    </div>
+
+                    <div class="product-detail-card">
+                        <img src="images/ginger.jpg" alt="Fresh Ginger">
+                        <div class="product-info">
+                            <h3>Zesty Ginger</h3>
+                            <p class="description">Aromatic, potent ginger root. Grown in our mineral-rich soil without any chemicals.</p>
+                            <div class="details">
+                                <p><strong>Available:</strong> Fresh (April-August), Dried (year-round)</p>
+                                <p><strong>Packaging:</strong> 500g, 1kg, 5kg bulk</p>
+                                <p class="price">$6 / kg (fresh) | $12 / kg (dried)</p>
+                            </div>
+                            <button class="order-btn" onclick="orderProduct('Ginger')">Order on WhatsApp</button>
+                        </div>
+                    </div>
+
+                    <div class="product-detail-card">
+                        <img src="images/garlic.jpg" alt="Organic Garlic">
+                        <div class="product-info">
+                            <h3>Premium Garlic</h3>
+                            <p class="description">Large, flavorful bulbs with strong medicinal properties. Braid them for natural storage.</p>
+                            <div class="details">
+                                <p><strong>Available:</strong> Braided bulbs (Oct-Dec)</p>
+                                <p><strong>Packaging:</strong> Single bulbs, 10-bulb braids, 1kg bags</p>
+                                <p class="price">$10 / kg (braided)</p>
+                            </div>
+                            <button class="order-btn" onclick="orderProduct('Garlic')">Order on WhatsApp</button>
+                        </div>
+                    </div>
+
+                    <div class="product-detail-card">
+                        <img src="images/herbs.jpg" alt="Mixed Herbs">
+                        <div class="product-info">
+                            <h3>Medicinal Herbs</h3>
+                            <p class="description">Moringa, Artemisia, Lemon Balm, and traditional Zimbabwean herbs. Dried and fresh.</p>
+                            <div class="details">
+                                <p><strong>Available:</strong> Seasonal (inquire)</p>
+                                <p><strong>Packaging:</strong> 50g, 100g dried packets</p>
+                                <p class="price">From $3 / packet</p>
+                            </div>
+                            <button class="order-btn" onclick="orderProduct('Herbs')">Order on WhatsApp</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Livestock -->
+                <h2 class="category-title">🐐 Organic Livestock</h2>
+                <div class="products-grid">
+                    <div class="product-detail-card">
+                        <img src="images/goats.jpg" alt="Free-range Goats">
+                        <div class="product-info">
+                            <h3>Free-Range Goats</h3>
+                            <p class="description">Boer and indigenous breeds. Grass-fed, naturally raised without hormones or antibiotics.</p>
+                            <div class="details">
+                                <p><strong>Available:</strong> Live goats (year-round), Processed meat (by order)</p>
+                                <p><strong>Average Weight:</strong> 25-45kg live weight</p>
+                                <p class="price">$4.50 / kg (live weight) | $8 / kg (processed)</p>
+                            </div>
+                            <button class="order-btn" onclick="orderProduct('Goats')">Order on WhatsApp</button>
+                        </div>
+                    </div>
+
+                    <div class="product-detail-card">
+                        <img src="images/rabbits.jpg" alt="Organic Rabbits">
+                        <div class="product-info">
+                            <h3>Organic Rabbits</h3>
+                            <p class="description">New Zealand White and Californian breeds. Raised on natural feed, perfect breeding stock.</p>
+                            <div class="details">
+                                <p><strong>Available:</strong> Breeding stock, Meat rabbits, Rabbit manure (great fertilizer!)</p>
+                                <p><strong>Average Weight:</strong> 2.5-4kg</p>
+                                <p class="price">$15 / rabbit (breeding stock) | $8 / rabbit (meat)</p>
+                            </div>
+                            <button class="order-btn" onclick="orderProduct('Rabbits')">Order on WhatsApp</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bulk Orders -->
+        <section class="bulk-orders">
+            <div class="container">
+                <h2>Wholesale & Bulk Orders</h2>
+                <p>Restaurants, processors, and retailers welcome! Contact us for:</p>
+                <ul>
+                    <li>Competitive wholesale pricing</li>
+                    <li>Consistent supply agreements</li>
+                    <li>Custom packaging</li>
+                    <li>Delivery to Harare, Chinhoyi, Kariba</li>
+                </ul>
+                <button class="btn-primary" onclick="orderProduct('Wholesale Inquiry')">Discuss Wholesale</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Doma Organic Farm | <a href="tel:+263777123456">+263 777 123 456</a></p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
